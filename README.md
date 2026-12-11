@@ -2,9 +2,9 @@
 
 [Download the latest combined Mac installer](https://github.com/SomaSam38/dobby-tv-updates/releases/latest/download/Dobby-TV-Installer-Mac.zip)
 
-This permanent download link follows the latest published installer. It currently downloads **2.0.4**; keep sharing the same link for future versions.
+This permanent download link follows the latest published installer. It currently downloads **2.0.5**; keep sharing the same link for future versions.
 
-Includes **Dobby TV 1.9.86** and optional **Casa Home 2.6.31**. Intel or Apple silicon, macOS 13+. Developer ID signed and notarised by Apple. No AI, Codex, Terminal, system Python or Tizen Studio needed.
+Includes **Dobby TV 1.9.147** and optional **Casa Home 2.6.45**. Intel or Apple silicon, macOS 13+. Developer ID signed and notarised by Apple. No AI, Codex, Terminal, system Python or Tizen Studio needed.
 
 Unzip, move Dobby TV Installer to Applications, open it and follow the setup guide. Allow Local Network access. Keep the Mac and TV on the same home network. Samsung Developer Mode and a Samsung sign-in are part of initial TV setup. Confirm the TV is already on and unused before setup. Open Dobby TV afterwards and enter your own playlist login. No channels or provider accounts are included.
 
@@ -14,17 +14,17 @@ Unzip, move Dobby TV Installer to Applications, open it and follow the setup gui
 
 **Already have Dobby?** An installation from another Mac needs a verified setup file from Sam and its original signing files before this Mac can update it. An unpaired Casa-only installation needs original-author recovery. Never uninstall/reset either app or replace signing certificates to retry. Keep the private support folder for original certificates and encrypted backups.
 
-Setup remembers its choices and receipts and offers Resume Setup Checks after interruption. Uncertain install acknowledgements never authorise a blind reinstall. Current progress, settings, pairings, alarms and audio are backed up and checked across independent app restarts. Supported Casa backup versions are 2.6.25, 2.6.26, 2.6.29, 2.6.30 and 2.6.31; unsupported versions stop safely. Explicit Home preference changes require Casa 2.6.29, 2.6.30 or 2.6.31.
+Setup remembers its choices and receipts and offers Resume Setup Checks after interruption. Uncertain install acknowledgements never authorise a blind reinstall. Current progress, settings, pairings, alarms and audio are backed up and checked across independent app restarts. Supported Casa backup versions are 2.6.25, 2.6.26, 2.6.29–2.6.31, 2.6.33–2.6.38 and 2.6.45; unsupported versions stop safely.
 
 Enable automatic Dobby update checks to check/download while the Mac is awake. Installation waits for TV-free confirmation and fresh saved-data checks. The Mac is not needed for normal TV viewing. This is not a TV-browser or Samsung Store installer.
 
-**Family beta validation:** 211 installer regression checks, final Intel/Apple silicon package checks and 228 focused Dobby playback, resume, remote-control and ownership tests pass. Dobby 1.9.86 was installed on a physical Samsung TV with the original signing files; Dobby and Casa data matched after independent cold restarts. CNN picture and audible sound were confirmed after a clean restart. The release adds a larger live reserve, reconnects stalled playback and explicitly activates audio for visible live playback after reconnecting. Existing Skip Intro and saved-list/Casa resume fixes remain included. Brief pauses were still observed during testing; sustained smoothness across providers and TVs is not established. The final deliberate-stall test was interrupted, so it is not reported as a completed 1.9.86 hardware test. Cancelled older-TV performance work is excluded. Fresh installation on a separate empty TV and full-power Casa Home startup remain unverified. Samsung certificate/TV support may require opening Casa Home manually after a full restart.
+**Family beta validation:** 230 installer checks pass, and the final extracted installer passes Intel/Apple silicon, signature, notarization and Gatekeeper checks. Samsung regression checks pass, and 25 browser screens match between Chromium 69 and current Chrome; large-text playback controls are also checked. Native Mac/iPhone sync and category pins have automated coverage, including pin persistence after reopening. Fresh installation on a separate empty TV and full-power Casa startup remain unverified; some TVs may need Casa opened manually after a full restart.
 
 Private accounts, signing keys and encrypted backups stay on the owner’s TV/Mac and are not uploaded here. The installer includes local privacy-safe support export. Do not disable Mac security settings.
 
 Dobby TV is based on [OpenIPTV](https://github.com/shayanline/OpenIPTV); Casa Home and signing tools are based on AeroTizen. MIT and third-party notices are included. TV update metadata is Ed25519 signed; future releases are tested and published by Sam.
 
-Mac ZIP SHA-256: `1900192174286ad99e457f91ba5f272bea0a6bde0ca6fda30547a129707af6d5`
+Mac ZIP SHA-256: `cb9bf96723ad0e489f0bdc8fddedc41c03350ff7d2e5665f0bdb593d41edd90c`
 
 [Previous Dobby-only installer 1.4.1](https://github.com/SomaSam38/dobby-tv-updates/releases/download/installer-1.4.1/Dobby-TV-Installer-Mac-1.4.1.zip)
 
@@ -42,6 +42,15 @@ Casa Home uses neutral shared bedtime reminders; household-specific messages are
 
 ### Live playback update — 4 November 2026
 
-The permanent Mac download now includes installer **2.0.4**, Dobby TV **1.9.86** and optional Casa Home **2.6.31**. Live channels receive a deeper buffer reserve and automatic reconnection when playback gets stuck; the reconnect path also activates the live player’s audio output. Allow a little more time when starting a channel. The app does not periodically restart a healthy channel.
+The 4 November release included installer **2.0.4**, Dobby TV **1.9.86** and optional Casa Home **2.6.31**. Live channels receive a deeper buffer reserve and automatic reconnection when playback gets stuck; the reconnect path also activates the live player’s audio output. Allow a little more time when starting a channel. The app does not periodically restart a healthy channel.
 
 This updates the Mac-assisted installation path. TV-only self-updating is still experimental and is not included. Existing TV installations need their original pairing/signing files and a Mac-assisted update; there is no unattended TV package installation. Casa’s shared package is unchanged and contains no household-specific bedtime copy.
+
+
+### December 2026
+
+The installer now includes Dobby TV 1.9.147 and optional Casa Home 2.6.45. Dobby lists Series, Movies, Live TV and Guide in that order where available. Pin frequently used categories from Settings → Playlists → Categories. Playback recovery, search, subtitles and TV sync improvements are included. Shared sync covers matching-account saved titles, viewing progress, watched episodes and intro timings; category pins are local display preferences.
+
+[Download Dobby TV for Mac 1.0.0 (11)](https://github.com/SomaSam38/dobby-tv-updates/releases/download/mac-player-1.0.0-11/Dobby-TV-Mac-1.0.0-11-AppleSilicon.zip) to watch on an Apple silicon Mac running macOS 15 or later. This player is separate from the universal Samsung installer above. It is Developer ID signed, notarized and stapled.
+
+[iPhone/iPad family TestFlight](https://testflight.apple.com/join/sWD53yn9) includes version 1.0.1 (34). The separate subscription beta stays on its existing internal track, with subscription behaviour unchanged.
