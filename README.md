@@ -2,9 +2,9 @@
 
 [Download the latest combined Mac installer](https://github.com/SomaSam38/dobby-tv-updates/releases/latest/download/Dobby-TV-Installer-Mac.zip)
 
-This permanent download link follows the latest published installer. It currently downloads **2.0.5**; keep sharing the same link for future versions.
+This permanent download link follows the latest published installer. It currently downloads **2.0.6**; keep sharing the same link for future versions.
 
-Includes **Dobby TV 1.9.147** and optional **Casa Home 2.6.45**. Intel or Apple silicon, macOS 13+. Developer ID signed and notarised by Apple. No AI, Codex, Terminal, system Python or Tizen Studio needed.
+Includes **Dobby TV 1.9.150** and optional **Casa Home 2.6.45**. Intel or Apple silicon, macOS 13+. Developer ID signed and notarised by Apple. No AI, Codex, Terminal, system Python or Tizen Studio needed.
 
 Unzip, move Dobby TV Installer to Applications, open it and follow the setup guide. Allow Local Network access. Keep the Mac and TV on the same home network. Samsung Developer Mode and a Samsung sign-in are part of initial TV setup. Confirm the TV is already on and unused before setup. Open Dobby TV afterwards and enter your own playlist login. No channels or provider accounts are included.
 
@@ -18,13 +18,13 @@ Setup remembers its choices and receipts and offers Resume Setup Checks after in
 
 Enable automatic Dobby update checks to check/download while the Mac is awake. Installation waits for TV-free confirmation and fresh saved-data checks. The Mac is not needed for normal TV viewing. This is not a TV-browser or Samsung Store installer.
 
-**Family beta validation:** 230 installer checks pass, and the final extracted installer passes Intel/Apple silicon, signature, notarization and Gatekeeper checks. Samsung regression checks pass, and 25 browser screens match between Chromium 69 and current Chrome; large-text playback controls are also checked. Native Mac/iPhone sync and category pins have automated coverage, including pin persistence after reopening. Fresh installation on a separate empty TV and full-power Casa startup remain unverified; some TVs may need Casa opened manually after a full restart.
+**Family beta validation** — 230 installer tests passed. The extracted installer passed signature, notarisation, Gatekeeper, Intel and Apple silicon checks. On a Samsung TV we verified saved data after relaunch, phone pairing, artwork, group ordering and live channel changes. Fresh installation on an empty TV and performance on older models remain unverified. Some TVs may need Casa opened manually after a full restart.
 
 Private accounts, signing keys and encrypted backups stay on the owner’s TV/Mac and are not uploaded here. The installer includes local privacy-safe support export. Do not disable Mac security settings.
 
 Dobby TV is based on [OpenIPTV](https://github.com/shayanline/OpenIPTV); Casa Home and signing tools are based on AeroTizen. MIT and third-party notices are included. TV update metadata is Ed25519 signed; future releases are tested and published by Sam.
 
-Mac ZIP SHA-256: `cb9bf96723ad0e489f0bdc8fddedc41c03350ff7d2e5665f0bdb593d41edd90c`
+Mac ZIP SHA-256: `c04aee47bc69e2e7c4554c205a919bd43dd9cb435adaba9033762d00e84267c7`
 
 [Previous Dobby-only installer 1.4.1](https://github.com/SomaSam38/dobby-tv-updates/releases/download/installer-1.4.1/Dobby-TV-Installer-Mac-1.4.1.zip)
 
@@ -49,7 +49,7 @@ This updates the Mac-assisted installation path. TV-only self-updating is still 
 
 ### December 2026
 
-The installer now includes Dobby TV 1.9.147 and optional Casa Home 2.6.45. Dobby lists Series, Movies, Live TV and Guide in that order where available. Pin frequently used categories from Settings → Playlists → Categories. Playback recovery, search, subtitles and TV sync improvements are included. Shared sync covers matching-account saved titles, viewing progress, watched episodes and intro timings; category pins are local display preferences.
+The installer now includes Dobby TV 1.9.150 and optional Casa Home 2.6.45. Dobby lists Series, Movies, Live TV and Guide in that order where available. In Movies or Series, highlight a group and press Left to change its position. Press the blue remote button while browsing to open Favourites. Playback recovery, search, subtitles and TV sync improvements are included. Shared sync covers matching-account saved titles, viewing progress, watched episodes and intro timings; category pins are local display preferences.
 
 [Download Dobby TV for Mac 1.0.0 (11)](https://github.com/SomaSam38/dobby-tv-updates/releases/download/mac-player-1.0.0-11/Dobby-TV-Mac-1.0.0-11-AppleSilicon.zip) to watch on an Apple silicon Mac running macOS 15 or later. This player is separate from the universal Samsung installer above. It is Developer ID signed, notarized and stapled.
 
