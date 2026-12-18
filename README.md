@@ -12,6 +12,8 @@ Unzip, move Dobby TV Installer to Applications, open it and follow the setup gui
 
 **Casa Home is optional.** Choose Add Casa Home if wanted, then choose its separate TV Home screen preference. Keep current is the default: existing choices are retained and a new Casa installation starts with automatic Home takeover off. Existing apps are kept rather than overwritten. Casa setup/backups require the Mac on the same network; the iPhone relay does not install Casa.
 
+**Updating Dobby on Samsung** — Open Mac installer 2.0.5 or later, choose Check for Updates and confirm when the TV is free. If you have an older installer, download the latest version above. Keep your original setup and signing files.
+
 **Already have Dobby?** An installation from another Mac needs a verified setup file from Sam and its original signing files before this Mac can update it. An unpaired Casa-only installation needs original-author recovery. Never uninstall/reset either app or replace signing certificates to retry. Keep the private support folder for original certificates and encrypted backups.
 
 Setup remembers its choices and receipts and offers Resume Setup Checks after interruption. Uncertain install acknowledgements never authorise a blind reinstall. Current progress, settings, pairings, alarms and audio are backed up and checked across independent app restarts. Supported Casa backup versions are 2.6.25, 2.6.26, 2.6.29–2.6.31, 2.6.33–2.6.38 and 2.6.45; unsupported versions stop safely.
@@ -51,6 +53,8 @@ This updates the Mac-assisted installation path. TV-only self-updating is still 
 
 The installer now includes Dobby TV 1.9.150 and optional Casa Home 2.6.45. Dobby lists Series, Movies, Live TV and Guide in that order where available. In Movies or Series, highlight a group and press Left to change its position. Press the blue remote button while browsing to open Favourites. Playback recovery, search, subtitles and TV sync improvements are included. Shared sync covers matching-account saved titles, viewing progress, watched episodes and intro timings; category pins are local display preferences.
 
-[Download Dobby TV for Mac 1.0.0 (11)](https://github.com/SomaSam38/dobby-tv-updates/releases/download/mac-player-1.0.0-11/Dobby-TV-Mac-1.0.0-11-AppleSilicon.zip) to watch on an Apple silicon Mac running macOS 15 or later. This player is separate from the universal Samsung installer above. It is Developer ID signed, notarized and stapled.
+[Download Dobby TV for Mac 1.0.0 (12)](https://github.com/SomaSam38/dobby-tv-updates/releases/download/mac-player-1.0.0-12/Dobby-TV-Mac-1.0.0-12-AppleSilicon.zip) to watch on an Apple silicon Mac running macOS 15 or later. This player is separate from the universal Samsung installer above. It is Developer ID signed, notarized and stapled.
 
-[iPhone/iPad family TestFlight](https://testflight.apple.com/join/sWD53yn9) includes version 1.0.1 (34). The separate subscription beta stays on its existing internal track, with subscription behaviour unchanged.
+[iPhone/iPad family TestFlight](https://testflight.apple.com/join/sWD53yn9) includes version 1.0.1 (35). The separate subscription beta stays on its existing internal track, with subscription behaviour unchanged.
+
+On iPhone or iPad, tap the pin beside a group, then touch and hold that pin to reorder it. On Mac, right-click the pin. Group order stays on that device.
