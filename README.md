@@ -2,16 +2,16 @@
 
 [Download the Mac installer](https://github.com/SomaSam38/dobby-tv-updates/releases/latest/download/Dobby-TV-Installer-Mac.zip)
 
-**Installer 2.0.7** includes **Dobby TV 1.9.151** and optional **Casa Home 2.6.46**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
+**Installer 2.0.8** includes **Dobby TV 1.9.154** and optional **Casa Home 2.6.46**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
 
-Open **Ambience** in Dobby TV to choose a scene. Each scene downloads the first time you use it. The Fireplace shortcut in Casa Home opens Dobby TV.
+Open **Ambience** in Dobby TV to choose from four fireplaces. Select a full view or a close-up. The first play downloads the view you choose. The Fireplace shortcut in Casa Home opens Dobby TV.
 
 ## Update an existing TV
 
 Keep both apps installed. Use the same setup and signing files you used to install them. Leave the TV on Samsung Home or Casa Home while it’s free. Keep the remote untouched during each update.
 
 1. Unzip the download, move Dobby TV Installer to Applications and open it. Allow local network access. Connect the Mac and TV to the same home network.
-2. Select your paired TV, choose **Check for Updates**, then **Install 1.9.151** if offered. Wait for the saved data checks to finish.
+2. Select your paired TV, choose **Check for Updates**, then **Install 1.9.154** if offered. Wait for the saved data checks to finish.
 3. For Casa, select **Add or update Casa Home**. Keep the current Home screen preference unless you want to change it. Choose **Add or Update Casa Home** and confirm when prompted.
 
 If a check is interrupted, follow the installer’s prompt to finish verification or resume setup. Keep your original certificates and backups. If you have moved to another Mac, contact Sam for the original setup files before continuing.
@@ -26,9 +26,9 @@ Open Dobby TV and enter your own playlist login. No channels or provider account
 
 ## Release checks
 
-The Mac installer passed 236 tests and the extracted ZIP passed Gatekeeper and both architecture checks. The two TV builds were checked on an existing Samsung installation for saved progress, pairing, alarms, scene playback and the Casa shortcut. A clean installation on an empty TV and performance on older models remain unverified.
+The Mac installer passed 236 tests and the extracted ZIP passed Gatekeeper and both architecture checks. On an existing Samsung TV, all eight fireplace views started playing. The saved view also played offline. Saved progress, pairing and Casa alarms passed verification. A clean installation on an empty TV and performance on older models remain unverified.
 
-Mac ZIP SHA-256 `749a73eabe0464471286701f25f0b2a69d95fa3fb18ebe4861ef7909ea2ef78a`
+Mac ZIP SHA-256 `335e50ae2a1f1b6a2eddbb57bd141840ef19bc7a53d4cb7f64897772075f8ba8`
 
 Keep Mac security settings enabled. Private credentials and backups are excluded from this download.
 
