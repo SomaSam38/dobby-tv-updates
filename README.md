@@ -1,38 +1,36 @@
-# Dobby TV and Casa Home for Samsung
+# Dobby TV for Samsung
 
 [Download the Mac installer](https://github.com/SomaSam38/dobby-tv-updates/releases/latest/download/Dobby-TV-Installer-Mac.zip)
 
-**Installer 2.0.10** includes **Dobby TV 1.9.158** and optional **Casa Home 2.6.47**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
+**Installer 2.0.11** includes **Dobby TV 1.9.160**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
 
-Open **Ambience** in Dobby TV to choose from four fireplaces. Select a full view or a close-up. Each view downloads on first play and stays saved when space allows. Choose Auto, Day or Night under Lighting. The Fireplace shortcut in Casa Home opens Dobby TV.
+Dobby TV works on its own. Open **Ambience** to choose a fireplace, a full view or a close-up and Auto, Day or Night lighting. Each view downloads on first play and stays saved when space allows. Set your own reminders in Dobby TV.
 
 ## Update an existing TV
 
-Keep both apps installed. Use the same setup and signing files you used to install them. Leave the TV on Samsung Home or Casa Home while it’s free. Keep the remote untouched during each update.
+If you already use Casa Home, keep it installed until you’ve checked your viewing progress, lists and reminders in Dobby. Casa Home is retired. This update leaves existing apps, data and Home preferences in place. Keep your original signing files and backups.
 
-1. Unzip the download, move Dobby TV Installer to Applications and open it. Allow local network access. Connect the Mac and TV to the same home network.
-2. Select your paired TV, choose **Check for Updates**, then **Install 1.9.158** if offered. Wait for the saved data checks to finish.
-3. For Casa, select **Add or update Casa Home**. Keep the current Home screen preference unless you want to change it. Choose **Add or Update Casa Home** and confirm when prompted.
+1. Unzip the download, move Dobby TV Installer to Applications and open it on the Mac that set up your TV. Allow local network access. Connect the Mac and TV to the same home network.
+2. When nobody is watching, leave the TV on Samsung Home. Select your paired TV, choose **Check for Updates**, then **Install 1.9.160** if offered.
+3. Leave the remote untouched until the saved data checks finish. If interrupted, choose **Finish Saved-Data Checks** when offered. If you have an unfinished setup or changed Macs, keep your original files and contact Sam before continuing.
 
-If a check is interrupted, follow the installer’s prompt to finish verification or resume setup. Keep your original certificates and backups. If you have moved to another Mac, contact Sam for the original setup files before continuing.
-
-**Using Dobby Connect on iPhone?** Update Dobby Connect in TestFlight when available. Ask Sam to start a session, then open your private link on the TV’s Wi-Fi. Select **Add or update Casa Home** if wanted and confirm each step when the TV is free. Keep Connect open until the checks finish.
+**Using Dobby Connect on iPhone or iPad?** Update Dobby Connect in TestFlight when available. Ask Sam to start a session on the paired Mac, then open your private link on the TV’s Wi-Fi. Choose **Update Dobby** and confirm when the TV is free. Keep Connect on screen until the checks finish.
 
 ## Set up a new TV
 
-Open the installer and follow the setup guide. Samsung Developer Mode and a Samsung sign-in are part of initial setup. Casa is optional and leaves Samsung Home as the default on a new installation. Some TVs need Casa opened manually after a full restart.
+Open the installer and follow the setup guide. Samsung Developer Mode and a Samsung sign-in are part of initial setup. Choose **Install Dobby TV**. Samsung Home stays in control.
 
 Open Dobby TV and enter your own playlist login. No channels or provider accounts are included. You can watch without a Mac. Automatic update checks can run while the Mac is awake. Each installation still needs confirmation.
 
 ## Release checks
 
-The Mac installer passed 236 tests and the extracted ZIP passed Gatekeeper and both architecture checks. On an existing Samsung TV, the Starlit Palace close-up played on first download and again from storage. Saved progress, phone pairing and Casa alarms passed verification after relaunch. A clean installation on an empty TV and performance on older models remain unverified.
+The Mac installer passed 236 tests. The extracted ZIP passed Gatekeeper and both architecture checks. On an existing Samsung TV, Dobby passed saved data, pairing, Back, backup and restart checks after a supervised migration. A clean installation on an empty TV and performance on older models remain unverified.
 
-Mac ZIP SHA-256 `d41b0d006a70fca191da6263817e8632340e07bf1ed53b10951984e5073ae97c`
+Mac ZIP SHA-256 `8bae7224e9d9c7a71c503ccf72fbbdedff6e758068e1e06996714ef3252048d3`
 
 Keep Mac security settings enabled. Private credentials and backups are excluded from this download.
 
-Dobby TV is based on [OpenIPTV](https://github.com/shayanline/OpenIPTV). Casa Home and signing tools are based on AeroTizen. MIT and third-party notices are included.
+Dobby TV is based on [OpenIPTV](https://github.com/shayanline/OpenIPTV). The signing tools are based on AeroTizen. MIT and third-party notices are included.
 
 ## Other Dobby apps and controls
 
@@ -44,6 +42,6 @@ Dobby lists Series, Movies, Live TV and Guide in that order where available. In 
 
 On iPhone or iPad, tap the pin beside a group, then touch and hold that pin to reorder it. On Mac, right-click the pin. Group order stays on that device.
 
-## Publishing future combined installers
+## Publishing future installers
 
-Every new latest installer release must include `Dobby-TV-Installer-Mac.zip`, containing the exact signed, notarised and validated versioned ZIP, plus its matching SHA-256 file. Keep the versioned asset for reproducibility. Verify both files have the same SHA-256 and anonymously verify the permanent download link after publication. Only mark a release as latest when the combined installer assets are present; keep other releases from moving this download link. Update the included app versions and validation notes here for each release.
+Every new latest installer release must include `Dobby-TV-Installer-Mac.zip`, containing the exact signed, notarised and validated versioned ZIP, plus its matching SHA-256 file. Keep the versioned asset for reproducibility. Verify both files have the same SHA-256 and anonymously verify the permanent download link after publication. Only mark a release as latest when all four installer assets are present; keep other releases from moving this download link. Update the included app versions and validation notes here for each release.
