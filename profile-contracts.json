@@ -225,6 +225,26 @@
     },
     "sha256": "a3f701b6303c0373b52c995954d370645748fd9b3f6b050eefdc1cd5d15d980a"
   },
+  "1.9.159": {
+    "devicePairingMirror": 1,
+    "flush": "r",
+    "loader": "system",
+    "module": "assets/profileStartup-legacy-Dyvzr-Hr.js",
+    "settingsDefaults": {
+      "backgroundScene": "none"
+    },
+    "sha256": "a3f701b6303c0373b52c995954d370645748fd9b3f6b050eefdc1cd5d15d980a"
+  },
+  "1.9.160": {
+    "devicePairingMirror": 1,
+    "flush": "r",
+    "loader": "system",
+    "module": "assets/profileStartup-legacy-FpQyCSfE.js",
+    "settingsDefaults": {
+      "backgroundScene": "none"
+    },
+    "sha256": "930de98b3d9b98fc1a859066b7b8ce34e30e5d319dee139ff70bba2788c92b67"
+  },
   "1.9.68": {
     "flush": "r",
     "module": "assets/profileStartup-CXUO3XE8.js",
