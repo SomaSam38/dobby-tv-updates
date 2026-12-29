@@ -2,7 +2,7 @@
 
 [Download the Mac installer](https://github.com/SomaSam38/dobby-tv-updates/releases/latest/download/Dobby-TV-Installer-Mac.zip)
 
-**Installer 2.0.11** includes **Dobby TV 1.9.160**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
+**Installer 2.0.12** includes **Dobby TV 1.9.174**. It runs on Intel and Apple silicon Macs with macOS 13 or later. Apple has notarised the installer.
 
 Dobby TV works on its own. Open **Ambience** to choose a fireplace, a full view or a close-up and Auto, Day or Night lighting. Each view downloads on first play and stays saved when space allows. Set your own reminders in Dobby TV.
 
@@ -11,10 +11,10 @@ Dobby TV works on its own. Open **Ambience** to choose a fireplace, a full view 
 If you already use Casa Home, keep it installed until you’ve checked your viewing progress, lists and reminders in Dobby. Casa Home is retired. This update leaves existing apps, data and Home preferences in place. Keep your original signing files and backups.
 
 1. Unzip the download, move Dobby TV Installer to Applications and open it on the Mac that set up your TV. Allow local network access. Connect the Mac and TV to the same home network.
-2. When nobody is watching, leave the TV on Samsung Home. Select your paired TV, choose **Check for Updates**, then **Install 1.9.160** if offered.
+2. When nobody is watching, leave the TV on Samsung Home. Select your paired TV, choose **Check for Updates**, then **Install 1.9.174** if offered.
 3. Leave the remote untouched until the saved data checks finish. If interrupted, choose **Finish Saved-Data Checks** when offered. If you have an unfinished setup or changed Macs, keep your original files and contact Sam before continuing.
 
-**Using Dobby Connect on iPhone or iPad?** Update Dobby Connect in TestFlight when available. Ask Sam to start a session on the paired Mac, then open your private link on the TV’s Wi-Fi. Choose **Update Dobby** and confirm when the TV is free. Keep Connect on screen until the checks finish.
+**Using Dobby Connect on iPhone or iPad?** Update Dobby Connect in TestFlight when available. Join the same Wi-Fi network as your TV, open your private link and allow Local Network access. The paired Mac needs to be awake with Dobby Connect online. Choose **Update Dobby** and confirm when the TV is free. Keep Connect on screen until the checks finish.
 
 ## Set up a new TV
 
@@ -24,9 +24,9 @@ Open Dobby TV and enter your own playlist login. No channels or provider account
 
 ## Release checks
 
-The Mac installer passed 236 tests. The extracted ZIP passed Gatekeeper and both architecture checks. On an existing Samsung TV, Dobby passed saved data, pairing, Back, backup and restart checks after a supervised migration. A clean installation on an empty TV and performance on older models remain unverified.
+The Mac installer passed 244 tests. The extracted ZIP passed Gatekeeper and both architecture checks. On an existing Samsung TV, the updated app opened with the new icon and retained saved data and pairing. A clean installation on an empty TV and performance on older models remain unverified.
 
-Mac ZIP SHA-256 `8bae7224e9d9c7a71c503ccf72fbbdedff6e758068e1e06996714ef3252048d3`
+Mac ZIP SHA-256 `af9e33fa782047b690a251eefdd5f4d2de532cb4d8166d7e014f747bee9d57c4`
 
 Keep Mac security settings enabled. Private credentials and backups are excluded from this download.
 
