@@ -345,6 +345,16 @@
     },
     "sha256": "252ae981857d1b776cce23d6c8489e7814f462c49256403ab8b72e61acf9ae27"
   },
+  "1.9.194": {
+    "devicePairingMirror": 1,
+    "flush": "r",
+    "loader": "system",
+    "module": "assets/profileStartup-legacy-DbhLF7Ih.js",
+    "settingsDefaults": {
+      "backgroundScene": "none"
+    },
+    "sha256": "252ae981857d1b776cce23d6c8489e7814f462c49256403ab8b72e61acf9ae27"
+  },
   "1.9.68": {
     "flush": "r",
     "module": "assets/profileStartup-CXUO3XE8.js",
@@ -535,7 +545,7 @@
     },
     "sha256": "fdd90136494ded742502988552f48f4f821cba5a58c8f7055468a3b19d44d0f2"
   },
-  "1.9.194": {
+  "1.9.196": {
     "devicePairingMirror": 1,
     "flush": "r",
     "loader": "system",
